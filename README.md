@@ -24,6 +24,8 @@
 [![Chroma](https://img.shields.io/badge/Chroma-FF4A00?style=flat-square&logo=chroma&logoColor=white)](https://www.trychroma.com/)
 [![Ollama](https://img.shields.io/badge/Ollama-lightgrey?style=flat-square&logo=ollama&logoColor=black)](https://ollama.com/)
 ![vLLM](https://img.shields.io/badge/vLLM-FC521E?style=flat-square)
+![MCP Server / Skills](https://img.shields.io/badge/MCP%20Server%20%2F%20Skills-6554C0?style=flat-square)
+![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square)
 
 ### Java 后端
 
@@ -44,22 +46,20 @@
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
-### Agent / 工具链
-
-[![Dify](https://img.shields.io/badge/Dify-1C293A?style=flat-square&logo=dify&logoColor=white)](https://dify.ai/)
-[![Coze](https://img.shields.io/badge/Coze-0A0A0A?style=flat-square&logo=coze&logoColor=white)](https://www.coze.cn/)
-[![n8n](https://img.shields.io/badge/n8n-FF6D5A?style=flat-square&logo=n8n&logoColor=white)](https://n8n.io/)
-![MCP Server / Skills](https://img.shields.io/badge/MCP%20Server%20%2F%20Skills-6554C0?style=flat-square)
-![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square)
-![DeepSeek API](https://img.shields.io/badge/DeepSeek%20API-4D6BFE?style=flat-square)
-
 ## 写作与证书
 
 - 技术博客：[cnblogs.com/ztn195](https://www.cnblogs.com/ztn195) — 200+ 篇技术笔记
 - 软件设计师（软考中级） · 英语四级
-- 大学生服务外包创新创业大赛 国家三等奖 · “东软杯” 一等奖
+- 大学生服务外包创新创业大赛 国家三等奖
 
 ## 联系方式
 
 - GitHub：[github.com/yhg-xxx](https://github.com/yhg-xxx)
 - 博客：[www.cnblogs.com/ztn195](https://www.cnblogs.com/ztn195)
+- 微信公众号：**霁月清风z**（微信扫一扫关注）
+
+<div align="center">
+
+<img src="wechat-qrcode.jpg" width="220" alt="微信公众号：霁月清风z 二维码">
+
+</div>
